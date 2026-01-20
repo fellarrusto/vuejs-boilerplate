@@ -1,0 +1,40 @@
+/* You can add global styles to this file, and also import other style files */
+@use 'primeicons/primeicons.css';
+@use '@/assets/tailwind.css';
+@use '@/assets/layout/layout.scss';
+@use '@/assets/demo/demo.scss';
+
+/* ───────── GLOBAL THIN SCROLLBAR ───────── */
+
+/* Chrome / Edge / Safari */
+::-webkit-scrollbar {
+  width: 4px;          /* larghezza verticale */
+  height: 4px;         /* altezza orizzontale */
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 0;              /* niente arrotondamento */
+}
+
+::-webkit-scrollbar-button {
+  display: none;                 /* rimuove frecce top/bottom */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;                          /* larghezza ridotta */
+  scrollbar-color: rgba(0, 0, 0, 0.15) transparent;
+}
+
+.vdr-highlight {
+  background-color: #fef08a;
+}
+
+[class*="app-dark"] .vdr-highlight {
+  background-color: #854d0e;
+}
